@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm 77T0T 👋
 
-<!--
-**77TOT/77TOT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我是一名来自**中山大学遥感科学与技术专业**的大二学生。我对数据科学、机器学习以及计算机视觉在遥感领域的应用充满热情！🌍
 
-Here are some ideas to get you started:
+### 🔭 我目前正在做的事情
+* **街景图像分析研究**：参与长期学术项目，利用 AI 模型（如 YOLO 和 Stable Diffusion）从 Google 街景中提取特定目标（如长椅），并进行历史街景变化检测。
+* **专业课程学习**：正在深入学习测绘学与遥感技术基础知识
+* **算法与建模**：刚参加完 2026 年美国大学生数学建模竞赛 (MCM)，完成了复杂系统的数据分析。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ 技术栈与开发工具
+* **编程语言**: Python
+* **深度学习框架**: PyTorch
+* **开发与数据科学工具**: VSCode, Jupyter, Conda, Git
+* **AI 模型**: YOLO, Stable Diffusion
+
+### 📫 如何联系我
+* Email:3541941527@qq.com
+⭐️ *From [77T0T](https://github.com/77T0T)*
